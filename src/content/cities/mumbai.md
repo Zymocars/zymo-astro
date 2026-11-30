@@ -1,7 +1,7 @@
 ---
 slug: mumbai
 cityName: Mumbai
-title: Mumbai Self-Drive Cars — Lonavala, Goa, Mahabaleshwar | Zymo
+title: Self-Drive Car Rental Mumbai ₹45/hr — Compare | Zymo
 description: Self-drive cars in Mumbai from ₹45/hr. Lonavala, Mahabaleshwar, Alibaug & Goa weekend drives. BKC, Andheri, Powai pickup. Multiple partners on Zymo.
 canonical: https://zymo.app/self-drive-car-rental-in-mumbai
 heroImage: /images/CityCars&Price/mumbai.webp

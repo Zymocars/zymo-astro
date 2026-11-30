@@ -1,7 +1,7 @@
 ---
 slug: delhi
 cityName: Delhi NCR
-title: Delhi Self-Drive Cars — Agra, Jaipur, Nainital | Zymo
+title: Self-Drive Car Rental Delhi ₹45/hr — Compare | Zymo
 description: Self-drive cars in Delhi NCR from ₹45/hr. Agra (230km), Jaipur (280km), Nainital (320km), Manali (530km). Gurugram, Noida pickup. Book on Zymo.
 canonical: https://zymo.app/self-drive-car-rental-in-delhi
 heroImage: /images/CityCars&Price/delhi.webp

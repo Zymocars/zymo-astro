@@ -1,7 +1,7 @@
 ---
 slug: bangalore
 cityName: Bangalore
-title: Bangalore Self-Drive — Coorg, Chikmagalur, Mysore | Zymo
+title: Bangalore Self-Drive Cars from ₹45/hr — Coorg | Zymo
 description: Self-drive cars in Bangalore from ₹45/hr. Coorg (255km), Chikmagalur (240km) coffee belts. Whitefield, Electronic City, Indiranagar pickup. Book on Zymo.
 canonical: https://zymo.app/self-drive-car-rental-in-bangalore
 heroImage: /images/CityCars&Price/bangalore.webp
