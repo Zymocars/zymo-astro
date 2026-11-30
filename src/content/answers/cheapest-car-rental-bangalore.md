@@ -28,8 +28,8 @@ bodyHtml: |
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What is the cheapest car rental in Bangalore?</dt>
     <dd>Hatchbacks at around ₹900–1,500 per day (from ₹45/hr) — Swift, i20, Tiago class. Sedans around ₹1,300–2,200/day, compact SUVs around ₹1,800–2,800/day. Compare partners for your exact dates; weekend rates run highest.</dd>
     
-    <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">How do I find the lowest rental price in Bangalore?</dt>
-    <dd>Compare all partners on Zymo for your exact dates — same car, same weekend, different prices. Book 3–7 days ahead; check Whitefield vs Koramangala vs Electronic City pickup zones, which sometimes differ.</dd>
+    <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">How do I pay less for a Bangalore rental?</dt>
+    <dd>Compare partners on Zymo for your exact dates — same car, same weekend, different prices. Book 3–7 days ahead; check Whitefield vs Koramangala vs Electronic City pickup zones, which sometimes differ.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Are there extra charges over the cheapest price?</dt>
     <dd>No platform fee from Zymo. Watch NICE Road tolls, Kempegowda airport parking, and Friday-evening surge — compare Whitefield vs Koramangala vs Electronic City zones. Fuel and parking are extra, deposit refunded after the trip.</dd>
@@ -75,9 +75,8 @@ faqs:
   - q: "What is the cheapest car rental in Bangalore?"
     a: |
         Hatchbacks at around ₹900–1,500 per day (from ₹45/hr) — Swift, i20, Tiago class. Sedans around ₹1,300–2,200/day, compact SUVs around ₹1,800–2,800/day. Compare partners for your exact dates; weekend rates run highest.
-  - q: "How do I find the lowest rental price in Bangalore?"
-    a: |
-        Compare all partners on Zymo for your exact dates — same car, same weekend, different prices. Book 3–7 days ahead; check Whitefield vs Koramangala vs Electronic City pickup zones, which sometimes differ.
+  - q: "How do I pay less for a Bangalore rental?"
+    a: "Compare partners on Zymo for your exact dates — same car, same weekend, different prices. Book 3–7 days ahead; check Whitefield vs Koramangala vs Electronic City pickup zones, which sometimes differ."
   - q: "Are there extra charges over the cheapest price?"
     a: |
         No platform fee from Zymo. Watch NICE Road tolls, Kempegowda airport parking, and Friday-evening surge — compare Whitefield vs Koramangala vs Electronic City zones. Fuel and parking are extra, deposit refunded after the trip.

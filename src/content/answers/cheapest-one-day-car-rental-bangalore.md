@@ -18,7 +18,7 @@ bodyHtml: |
     
     <section><h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">1-day price breakdown by car type</h2><p>Hatchbacks: around ₹900–1,500 for 24 hours; sedans (Dzire, Aura, Amaze): around ₹1,300–2,200; compact SUVs (Nexon, Brezza, Punch): around ₹1,800–2,800. Prices vary by partner, weekday vs weekend, and how far ahead you book — Friday and Saturday carry the highest demand in Bangalore. The booking page shows each partner's 24-hour total side by side so you compare the same 24 hours, not headline hourly rates.</p></section>
     <section><h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Hourly vs daily: the breakpoint</h2><p>Hourly billing (from ₹45/hr) wins for trips under about 8–10 hours. Past that, the 24-hour daily package is cheaper — a 12-hour Saturday at hourly rates can exceed the full-day price. If your plan is Whitefield to Nandi Hills and back (about 120 km round trip), a 10-hour hourly booking usually beats daily; for Mysore (145 km each way via the Expressway) or Coorg (255 km), take the 24-hour package.</p></section>
-    <section><h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">How to lock the lowest 1-day price</h2><p>Compare all partners on Zymo for your exact dates — the same hatchback on the same Saturday can be priced differently across partners. Book 3–7 days ahead for weekend dates; same-day Saturday bookings pay the highest rates. Zymo charges no platform fee, so the partner's 24-hour total at checkout is what you pay, plus the refundable security deposit. Fuel is extra — most partners hand over at a set level and require the same level back.</p></section>
+    <section><h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">How to lock the lowest 1-day price</h2><p>Compare partners on Zymo for your exact dates — the same hatchback on the same Saturday can be priced differently across partners. Book 3–7 days ahead for weekend dates; same-day Saturday bookings pay the highest rates. Zymo charges no platform fee, so the partner's 24-hour total at checkout is what you pay, plus the refundable security deposit. Fuel is extra — most partners hand over at a set level and require the same level back.</p></section>
     
     
     
@@ -35,7 +35,7 @@ bodyHtml: |
     <dd>No. Fuel is extra — partners hand over at a set level and require the same level back. Tolls (NICE Road, Expressway) and parking are also paid by you. The partner's 24-hour total at checkout is the car cost; Zymo adds no platform fee.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">How do I get the lowest 1-day rate?</dt>
-    <dd>Compare all partners for your exact dates on Zymo — same car, same Saturday, different prices. Book 3–7 days ahead for weekends; same-day Saturday bookings cost most. Consider pickup zone too — Whitefield vs Koramangala listings sometimes differ.</dd>
+    <dd>Compare partners for your exact dates on Zymo — same car, same Saturday, different prices. Book 3–7 days ahead for weekends; same-day Saturday bookings cost most. Consider pickup zone too — Whitefield vs Koramangala listings sometimes differ.</dd>
     </dl>
     </section>
     
@@ -83,6 +83,6 @@ faqs:
         No. Fuel is extra — partners hand over at a set level and require the same level back. Tolls (NICE Road, Expressway) and parking are also paid by you. The partner's 24-hour total at checkout is the car cost; Zymo adds no platform fee.
   - q: "How do I get the lowest 1-day rate?"
     a: |
-        Compare all partners for your exact dates on Zymo — same car, same Saturday, different prices. Book 3–7 days ahead for weekends; same-day Saturday bookings cost most. Consider pickup zone too — Whitefield vs Koramangala listings sometimes differ.
+        Compare partners for your exact dates on Zymo — same car, same Saturday, different prices. Book 3–7 days ahead for weekends; same-day Saturday bookings cost most. Consider pickup zone too — Whitefield vs Koramangala listings sometimes differ.
 ---
 
