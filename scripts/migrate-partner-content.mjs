@@ -91,6 +91,11 @@ async function main() {
         const howToSchema = metaConfigs.getPartnerHowToSchema();
         if (howToSchema) schemas.push(howToSchema);
       }
+      // EXP-02: /partner landing also carries its platform-comparison FAQPage.
+      if (page.kind === 'landing' && typeof metaConfigs.getPartnerLandingFAQSchema === 'function') {
+        const landingFaqSchema = metaConfigs.getPartnerLandingFAQSchema();
+        if (landingFaqSchema) schemas.push(landingFaqSchema);
+      }
     } catch (e) {
       console.warn(`[warn] partner schema fetch failed for ${page.urlSlug}: ${e.message}`);
     }
