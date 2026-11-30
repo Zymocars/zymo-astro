@@ -1,7 +1,7 @@
 ---
 slug: hyderabad
 cityName: Hyderabad
-title: Hyderabad Self-Drive Cars — Hampi, Warangal, Bidar | Zymo
+title: Hyderabad Self-Drive Cars from ₹45/hr — Hampi | Zymo
 description: Self-drive cars in Hyderabad from ₹45/hr. Hampi (380km), Warangal (150km) heritage runs. ORR access, HITEC, Gachibowli pickup. Book in 2 mins on Zymo.
 canonical: https://zymo.app/self-drive-car-rental-in-hyderabad
 heroImage: /images/CityCars&Price/hyderabad.webp

@@ -2,7 +2,7 @@
 slug: pune
 cityName: Pune
 title: Self-Drive Car Rental Pune ₹45/hr — Compare | Zymo
-description: Self-drive cars in Pune from multiple partners, one search. From ₹45/hr. Lonavala, Mahabaleshwar, Goa weekends. No Zymo fee. Compare & book in 2 mins on Zymo.
+description: Self-drive cars in Pune from ₹45/hr. Lonavala, Mahabaleshwar, Goa weekends. Multiple partners, one search. No Zymo fee. Book in 2 mins.
 canonical: https://zymo.app/self-drive-car-rental-in-pune
 heroImage: /images/CityCars&Price/pune.webp
 heroAlt: Self-drive car rental in Pune — compare prices on Zymo
@@ -143,7 +143,7 @@ schemas:
     "@type": LocalBusiness
     additionalType: https://schema.org/CarRental
     name: Zymo Self-Drive Car Rental Pune
-    description: Self-drive cars in Pune from multiple partners, one search. From ₹45/hr. Lonavala, Mahabaleshwar, Goa weekends. No Zymo fee. Compare & book in 2 mins on Zymo.
+    description: Self-drive cars in Pune from ₹45/hr. Lonavala, Mahabaleshwar, Goa weekends. Multiple partners, one search. No Zymo fee. Book in 2 mins.
     url: https://zymo.app/self-drive-car-rental-in-pune
     image: https://zymo.app/images/CityCars%26Price/pune.png
     email: hello@zymo.app
@@ -225,7 +225,7 @@ schemas:
     "@id": https://zymo.app/self-drive-car-rental-in-pune#webpage
     url: https://zymo.app/self-drive-car-rental-in-pune
     name: Self-Drive Car Rental in Pune — Zymo
-    description: Self-drive cars in Pune from multiple partners, one search. From ₹45/hr. Lonavala, Mahabaleshwar, Goa weekends. No Zymo fee. Compare & book in 2 mins on Zymo.
+    description: Self-drive cars in Pune from ₹45/hr. Lonavala, Mahabaleshwar, Goa weekends. Multiple partners, one search. No Zymo fee. Book in 2 mins.
     inLanguage: en-IN
     isPartOf:
       "@id": https://zymo.app/#website
