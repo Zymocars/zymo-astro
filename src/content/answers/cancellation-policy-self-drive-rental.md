@@ -1,7 +1,7 @@
 ---
 slug: "cancellation-policy-self-drive-rental"
 title: "Self-Drive Car Rental Cancellation Policy [2026] | Zymo"
-description: "Free cancellation up to 24-48 hours before pickup with most rental partners. Detailed cancellation tiers, refund timelines, no-show rules, force-majeure handling."
+description: "Free cancellation 72 or more hours before pickup on Zymo partner bookings (ZoomCar terms differ); 75% back 24–72 hours out, 50% under 24 hours. Timelines, no-show rules, force-majeure handling."
 canonical: "https://zymo.app/answers/cancellation-policy-self-drive-rental"
 h1: "What is the cancellation policy for self-drive car rentals?"
 publishedDate: "2026-05-05"
@@ -12,20 +12,19 @@ bodyHtml: |
     <h1 style="color:#FFFFFF;font-size:1.6rem;margin-bottom:0.5rem">What is the cancellation policy for self-drive car rentals?</h1>
     <p style="color:#8A94A6;font-size:0.85rem;margin-bottom:1.5rem">Updated June 2026 &middot; Partner-specific policies on the Zymo network</p>
     
-    <p data-speakable="true" style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">Cancellation policies for self-drive car rental in India vary by rental partner. Most offer free cancellation up to 24-48 hours before pickup. Cancellations within 24 hours typically incur a fee. No-shows (not arriving within 2 hours of pickup without notice) usually forfeit the entire booking amount. Exact policy is visible on the Zymo booking page before payment.</p>
+    <p data-speakable="true" style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">Cancellation rules on Zymo: partner bookings cancel free 72 or more hours before pickup; cancellations 24–72 hours out get 75% of the trip cost back, and under 24 hours 50%. The security deposit always comes back in full. No-shows (not arriving within 2 hours of pickup without notice) usually forfeit the trip cost. Exact policy is shown on the Zymo booking page before payment.</p>
     
     <section>
-    <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Typical cancellation tiers across rental partners</h2>
+    <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Zymo's cancellation tiers (partner bookings)</h2>
     <table style="width:100%;border-collapse:collapse;margin:1rem 0">
-    <thead><tr><th style="text-align:left;padding:10px 8px;border-bottom:1px solid #333;color:#FFFFFF;font-weight:600">Time before pickup</th><th style="text-align:left;padding:10px 8px;border-bottom:1px solid #333;color:#FFFFFF;font-weight:600">Typical cancellation fee</th></tr></thead>
+    <thead><tr><th style="text-align:left;padding:10px 8px;border-bottom:1px solid #333;color:#FFFFFF;font-weight:600">Time before pickup</th><th style="text-align:left;padding:10px 8px;border-bottom:1px solid #333;color:#FFFFFF;font-weight:600">What you get back</th></tr></thead>
     <tbody>
-    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">More than 48 hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Full refund (most partners)</td></tr>
-    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">24-48 hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Free with most partners; ~10-25% with some</td></tr>
-    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">12-24 hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">25-50% of booking amount</td></tr>
-    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Less than 12 hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">50-100% of booking amount</td></tr>
-    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">No-show (after pickup time)</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">100% — entire booking forfeit</td></tr>
+    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">72 or more hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Full refund</td></tr>
+    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">24–72 hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">75% of trip cost (deposit back in full)</td></tr>
+    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Less than 24 hours</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">50% of trip cost (deposit back in full)</td></tr>
+    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">No-show (after pickup time)</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Trip cost forfeit; deposit refunded</td></tr>
     </tbody></table>
-    <p style="font-size:0.85rem;color:#8A94A6">Specifics vary by partner. The booking page shows the exact cancellation policy for each car before payment.</p>
+    <p style="font-size:0.85rem;color:#8A94A6">ZoomCar bookings follow ZoomCar's own policy, shown at checkout. The booking page shows the exact cancellation policy for each car before payment.</p>
     </section>
     
     <section>
@@ -54,7 +53,7 @@ bodyHtml: |
     <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Related questions</h2>
     <dl>
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I cancel my Zymo booking for free?</dt>
-    <dd>Cancellation policies vary by rental partner — Zymo aggregates partners, each setting their own policy. Most partners offer free cancellation up to 24-48 hours before pickup. Cancellations within 24 hours of pickup typically incur a fee. The exact policy is visible on the booking page before payment.</dd>
+    <dd>Yes — cancel 72 or more hours before pickup for a full refund. Cancellations 24–72 hours out get 75% of the trip cost back; under 24 hours, 50%. The security deposit always comes back in full. Refunds reach your original payment method in 5–7 working days. The exact policy is shown on the booking page before payment. ZoomCar bookings follow ZoomCar's own policy, shown at checkout.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">When will I get my refund?</dt>
     <dd>Refunds are typically credited to your original payment method within 5–7 working days for partner-side cancellations. Security deposit refunds are made by Zymo within 5–7 working days after the trip.</dd>
@@ -102,7 +101,7 @@ bodyHtml: |
 faqs: 
   - q: "Can I cancel my Zymo booking for free?"
     a: |
-        Cancellation policies vary by rental partner — Zymo aggregates partners, each setting their own policy. Most partners offer free cancellation up to 24-48 hours before pickup. Cancellations within 24 hours of pickup typically incur a fee. The exact policy is visible on the booking page before payment.
+        Yes — cancel 72 or more hours before pickup for a full refund. Cancellations 24–72 hours out get 75% of the trip cost back; under 24 hours, 50%. The security deposit always comes back in full. Refunds reach your original payment method in 5–7 working days. The exact policy is shown on the booking page before payment. ZoomCar bookings follow ZoomCar's own policy, shown at checkout.
   - q: "When will I get my refund?"
     a: "Refunds are typically credited to your original payment method within 5–7 working days for partner-side cancellations. Security deposit refunds are made by Zymo within 5–7 working days after the trip."
   - q: "What if I'm running late and miss my pickup time?"
