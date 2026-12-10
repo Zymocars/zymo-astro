@@ -32,9 +32,11 @@ const webPageSchema = {
 ---
 
 <SeoPage title={title} description={description} canonical={canonical} jsonLd={[webPageSchema]}>
+  <slot name="before-content" />
   <article class="z-static">
     <Fragment set:html={bodyHtml} />
   </article>
+  <slot />
 </SeoPage>
 
 <style>

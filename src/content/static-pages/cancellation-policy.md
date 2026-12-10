@@ -1,17 +1,17 @@
 ---
 slug: "cancellation-policy"
 title: "Cancellation & Refund Policy | Zymo"
-description: "Understand Zymo's cancellation and refund policy for self-drive car rentals. Early, medium, and late cancellation tiers explained."
+description: "Check how cancellations and refunds work on Zymo, where to find the applicable terms for your trip, and how ZoomCar bookings differ."
 canonical: "https://zymo.app/cancellation-policy"
 bodyHtml: |
   <article style="background:#05070E;color:#B3B7C3;font-family:Poppins,sans-serif;padding:2rem 1rem;max-width:900px;margin:0 auto;line-height:1.8;font-size:0.95rem">
   <h1 style="color:#FFFFFF;font-size:1.6rem;margin-bottom:0.5rem">Cancellation &amp; Refund Policy</h1>
   
-  <p data-speakable="true" style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">Cancellation rules on Zymo depend on the rental partner fulfilling your booking. Each partner sets its own cancellation tiers, refund slabs, and timing. The exact policy that applies to your booking is shown on the checkout screen before you pay and again in your booking details inside the Zymo app. In general, host-initiated cancellations are eligible for a full refund, while last-minute user cancellations attract higher charges. Security deposits are always refunded in full, regardless of cancellation timing.</p>
+  <p data-speakable="true" style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">Zymo’s standard cancellation rules apply to eligible Zymo-managed bookings. ZoomCar bookings follow ZoomCar’s own rules. See the policy shown at checkout and in your booking details, and review the applicable refund before confirming cancellation.</p>
   
   <section>
   <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.3rem">How Cancellations Work on Zymo</h2>
-  <p>Zymo is an aggregator. The cars you book are listed by independent rental partners, and each partner has its own cancellation and refund framework. When you make a booking, the policy applicable to that specific partner is displayed transparently &mdash; before payment, after confirmation, and at the point of cancellation. Always rely on the policy displayed against your active booking rather than older screenshots, articles, or third-party blogs.</p>
+  <p>Check the terms shown before payment and follow the policy shown for your specific trip. Older screenshots or third-party articles may not reflect the terms of your booking.</p>
   </section>
   
   <section>
@@ -19,14 +19,14 @@ bodyHtml: |
   <ul>
   <li><strong>Partner-cancelled bookings:</strong> Eligible for a full refund, including all booking charges. The refund is initiated automatically.</li>
   <li><strong>Security deposits:</strong> Always refunded in full, regardless of when you cancel or whether the cancellation is partner-initiated or user-initiated.</li>
-  <li><strong>User-initiated cancellations:</strong> Refund amount depends on time-of-cancellation slabs set by the rental partner. Earlier cancellations typically attract lower charges; cancellations close to the trip start time or after the trip starts may attract higher charges or no refund.</li>
+  <li><strong>If you cancel:</strong> The applicable fee and refund depend on your booking terms and when you cancel. Check the applicable refund before confirming.</li>
   <li><strong>Refund timing:</strong> Once a cancellation is confirmed, Zymo initiates the refund; it reaches your original payment method in 5&ndash;7 working days.</li>
   </ul>
   </section>
   
   <section>
-  <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.3rem">Partner-Specific Cancellation Slabs</h2>
-  <p>Because slabs vary by partner, the most accurate cancellation policy for your booking is the one displayed against the booking itself. For a deeper write-up of common cancellation scenarios, partner differences, and Zymo&rsquo;s aggregator-specific handling, see the dedicated answer page: <a href="/answers/cancellation-policy-self-drive-rental" style="color:#4F7BFF;text-decoration:none">Cancellation policy for self-drive rentals in India</a>.</p>
+  <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.3rem">ZoomCar bookings</h2>
+  <p>ZoomCar follows its own terms. Check the specific cancellation policy at checkout and in your booking details.</p>
   </section>
   
   <section>

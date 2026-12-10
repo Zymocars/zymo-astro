@@ -1,0 +1,93 @@
+---
+const apiBase = import.meta.env.VITE_FUNCTIONS_API_URL || import.meta.env.PUBLIC_FUNCTIONS_API_URL || 'https://us-central1-letzrent-5f5a3.cloudfunctions.net/api';
+---
+<zymo-cancellation-policy id="current-policy" data-api-base={apiBase}>
+  <section aria-labelledby="current-cancellation-heading">
+    <h2 id="current-cancellation-heading">Current Zymo partner-car cancellation policy</h2>
+    <p role="status" data-status>For an exact quote on a new booking, check the terms shown before payment.</p>
+    <ul data-tiers hidden></ul>
+    <button type="button" data-retry hidden>Retry policy</button>
+    <p>For an existing trip, open <a href="/my-bookings">My Bookings</a>. <a href="/contact-us">Contact support</a> if you cannot verify your policy.</p>
+  </section>
+</zymo-cancellation-policy>
+
+<script>
+  type Tier = { tier: string; minHoursBeforePickup: number; inclusive: boolean; refundPercent: number; convenienceFeeInr: number };
+  function validTier(value: unknown): value is Tier {
+    if (!value || typeof value !== 'object') return false;
+    const { tier, minHoursBeforePickup, inclusive, refundPercent, convenienceFeeInr } = value as Record<string, unknown>;
+    return typeof tier === 'string' && tier.length > 0
+      && typeof minHoursBeforePickup === 'number' && Number.isFinite(minHoursBeforePickup) && minHoursBeforePickup >= 0
+      && typeof inclusive === 'boolean'
+      && typeof refundPercent === 'number' && Number.isFinite(refundPercent) && refundPercent >= 0 && refundPercent <= 100
+      && typeof convenienceFeeInr === 'number' && Number.isFinite(convenienceFeeInr) && convenienceFeeInr >= 0;
+  }
+
+  function range(tiers: Tier[], index: number) {
+    const { minHoursBeforePickup: min, inclusive } = tiers[index];
+    const upper = tiers[index - 1];
+    if (!upper) return inclusive ? `${min} hours or more` : `More than ${min} hours`;
+    const max = upper.minHoursBeforePickup;
+    if (index === tiers.length - 1 && min === 0 && inclusive) return upper.inclusive ? `Under ${max} hours` : `${max} hours or less`;
+    return `${inclusive ? min : `More than ${min}`} to ${upper.inclusive ? `less than ${max}` : `${max} or less`} hours`;
+  }
+
+  class ZymoCancellationPolicy extends HTMLElement {
+    private controller?: AbortController;
+    connectedCallback() {
+      this.querySelector('[data-retry]')?.addEventListener('click', this.load);
+      void this.load();
+    }
+    disconnectedCallback() {
+      this.controller?.abort();
+      this.querySelector('[data-retry]')?.removeEventListener('click', this.load);
+    }
+    private load = async () => {
+      const status = this.querySelector<HTMLElement>('[data-status]');
+      const list = this.querySelector<HTMLUListElement>('[data-tiers]');
+      const retry = this.querySelector<HTMLButtonElement>('[data-retry]');
+      if (!status || !list || !retry) return;
+      this.controller?.abort();
+      const controller = new AbortController();
+      this.controller = controller;
+      const timer = window.setTimeout(() => controller.abort(), 8000);
+      list.hidden = true;
+      retry.hidden = true;
+      status.textContent = 'Loading current cancellation terms…';
+      try {
+        const apiBase = this.dataset.apiBase;
+        if (!apiBase) throw new Error('Policy API not configured');
+        const response = await fetch(`${apiBase.replace(/\/$/, '')}/v1/policies`, { signal: controller.signal, cache: 'no-store' });
+        if (!response.ok) throw new Error('Policy unavailable');
+        const result = await response.json();
+        const tiers: unknown = result?.data?.cancellation?.refundTiers;
+        if (result?.success !== true || !Array.isArray(tiers) || tiers.length === 0 || !tiers.every(validTier)
+            || tiers.some((tier, i) => i > 0 && tier.minHoursBeforePickup >= tiers[i - 1].minHoursBeforePickup)
+            || new Set(tiers.map(tier => tier.tier)).size !== tiers.length) throw new Error('Invalid policy');
+        if (!this.isConnected || controller !== this.controller || controller.signal.aborted) return;
+        list.replaceChildren(...tiers.map((tier, index) => {
+          const item = document.createElement('li');
+          item.textContent = `${range(tiers, index)} before pickup: ${tier.refundPercent === 100 && tier.convenienceFeeInr === 0 ? 'Free cancellation, with ' : ''}${tier.refundPercent}% of your trip cost back${tier.convenienceFeeInr ? `; ₹${tier.convenienceFeeInr} convenience fee applies` : ''}.`;
+          return item;
+        }));
+        list.hidden = false;
+        status.textContent = 'These percentages apply to trip cost. Security deposits are refunded separately. Check your booking for its applicable terms.';
+      } catch {
+        if (!this.isConnected || controller !== this.controller) return;
+        status.textContent = 'We could not load the current cancellation terms. Retry or contact support before booking.';
+        retry.hidden = false;
+      } finally {
+        window.clearTimeout(timer);
+      }
+    };
+  }
+
+  if (!customElements.get('zymo-cancellation-policy')) customElements.define('zymo-cancellation-policy', ZymoCancellationPolicy);
+</script>
+
+<style>
+  zymo-cancellation-policy { display: block; max-width: 900px; margin: 1rem auto; padding: 0 1.25rem 2rem; }
+  h2 { font-size: 1.35rem; }
+  ul { padding-left: 1.25rem; list-style: disc; }
+  button { text-decoration: underline; }
+</style>
