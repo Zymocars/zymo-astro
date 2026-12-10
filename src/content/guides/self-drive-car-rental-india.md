@@ -188,7 +188,7 @@ bodyHtml: |
     <dd>Zymo aggregates prices from multiple rental partners. The same car can be priced differently across providers for the same dates. By comparing in one search, you see those prices side by side. Zymo charges zero platform fee.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What is the cancellation policy?</dt>
-    <dd>Zymo partner bookings cancel free up to 72 hours before pickup; 24–72 hours out get 75% of the trip cost back, and under 24 hours 50%. The security deposit always comes back in full. Check the specific policy on the booking page.</dd>
+    <dd>Zymo’s standard cancellation rules apply to eligible Zymo-managed bookings. ZoomCar bookings follow ZoomCar’s own rules. See the policy shown at checkout and in your booking details, and review the applicable refund before confirming cancellation. See the <a href="/cancellation-policy">Cancellation &amp; Refund Policy</a>.</dd>
     </dl>
     </section>
     

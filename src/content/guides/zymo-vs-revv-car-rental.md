@@ -83,7 +83,7 @@ bodyHtml: |
     
     <section>
     <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Cancellation Policy</h2>
-    <p>Cancellation flexibility varies by booking source. On Zymo, the rental partner sets the policy &mdash; visible on the car listing before you book. Most partners offer free cancellation up to 72 hours before pickup. Last-minute cancellations may incur a fee tied to the partner. On Revv, the cancellation policy is unified across the fleet and shown at checkout. For longer subscriptions, exit terms are governed by the subscription agreement.</p>
+    <p>Cancellation flexibility varies by booking source. On Zymo, check the terms shown at checkout before you book. See the <a href="/cancellation-policy">Cancellation &amp; Refund Policy</a>. ZoomCar follows its own rules. On Revv, the cancellation policy is unified across the fleet and shown at checkout. For longer subscriptions, exit terms are governed by the subscription agreement.</p>
     
     <p>Always confirm the cancellation policy before completing the booking &mdash; it's the single biggest variable in flexibility-sensitive trips like business travel and weekend plans.</p>
     </section>

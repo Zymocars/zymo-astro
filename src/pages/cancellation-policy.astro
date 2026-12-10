@@ -1,4 +1,14 @@
 ---
 import StaticPage from '../layouts/StaticPage.astro';
+import CurrentCancellationPolicy from '../components/CurrentCancellationPolicy.astro';
 ---
-<StaticPage slug="cancellation-policy" />
+<StaticPage slug="cancellation-policy">
+  <p slot="before-content" class="z-current-policy-link">
+    <a href="#current-policy">See current Zymo partner-car cancellation tiers</a>
+  </p>
+  <CurrentCancellationPolicy />
+</StaticPage>
+
+<style>
+  .z-current-policy-link { max-width: 900px; margin: 1.25rem auto 0; padding: 0 1.25rem; }
+</style>

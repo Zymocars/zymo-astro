@@ -41,6 +41,10 @@ bodyHtml: |
   </section>
   
   <section>
+  <h2 id="cancellation-and-refunds" style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.3rem">Cancellation and refunds</h2>
+  <p>Zymo’s standard cancellation rules apply to eligible Zymo-managed bookings. ZoomCar bookings follow ZoomCar’s own rules. See the policy shown at checkout and in your booking details, and review the applicable refund before confirming cancellation. See the <a href="/cancellation-policy">Cancellation &amp; Refund Policy</a>.</p>
+  </section>
+  <section>
   <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.3rem">III. Website / Mobile Application</h2>
   <p><strong>Content; Intellectual Property; Third Party Links.</strong> In addition to making Products available, this Platform also offers information and marketing materials of Alliance Partners. This Platform also offers information, both directly and through indirect links to third-party websites and applications, about its products. The Company does not always create the information offered on this Platform; instead the information is often gathered from other sources. To the extent that the Company does create the content on this Platform, such content is protected by intellectual property laws of India and international treaties.</p>
   <p>Unauthorized use of the material may violate copyright, trademark, and/or other laws. You acknowledge that your use of the content on this Platform is for personal, noncommercial use.</p>
