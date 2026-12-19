@@ -38,7 +38,7 @@ bodyHtml: |
     <dd>A compact SUV (Nexon, Creta) or premium SUV (XUV700, Scorpio N) is best for Jharkhand's mixed road quality. Forest track access near Betla and Palamu requires decent ground clearance.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents are needed for self-drive rental in Ranchi?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Jharkhand's state highways vary — confirm road conditions for specific outstation routes with the Zymo partner before booking.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Jharkhand's state highways vary — confirm road conditions for specific outstation routes with the Zymo partner before booking.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I drive a Ranchi self-drive car to Jamshedpur?</dt>
     <dd>Jamshedpur is 130 km from Ranchi (2.5 hours via NH33). Confirm at booking that the partner allows the trip. Confirm km allowance — 300 km/day should comfortably cover the round trip.</dd>
@@ -91,7 +91,7 @@ faqs:
     a: "A compact SUV (Nexon, Creta) or premium SUV (XUV700, Scorpio N) is best for Jharkhand's mixed road quality. Forest track access near Betla and Palamu requires decent ground clearance."
   - q: "What documents are needed for self-drive rental in Ranchi?"
     a: |
-        Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Jharkhand's state highways vary — confirm road conditions for specific outstation routes with the Zymo partner before booking.
+        Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Jharkhand's state highways vary — confirm road conditions for specific outstation routes with the Zymo partner before booking.
   - q: "Can I drive a Ranchi self-drive car to Jamshedpur?"
     a: "Jamshedpur is 130 km from Ranchi (2.5 hours via NH33). Confirm at booking that the partner allows the trip. Confirm km allowance — 300 km/day should comfortably cover the round trip."
   - q: "Is Ranchi a good base for a Jharkhand road trip?"

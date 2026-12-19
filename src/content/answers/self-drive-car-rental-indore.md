@@ -46,7 +46,7 @@ bodyHtml: |
     <dd>Ujjain is only 55 km (1 hour) from Indore — any car works. For the popular round trip including Omkareshwar and Maheshwar (about 240 km total), a compact sedan (Dzire, Amaze) or hatchback is sufficient.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents do I need for Indore self-drive rental?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Verification is completed online after booking, before pickup.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Verification is completed online after booking, before pickup.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I rent a self-drive car in Indore for a day trip to Maheshwar?</dt>
     <dd>Yes. Maheshwar is about 95 km (2 hours) from Indore. A day rental (8-hour, 150-200 km cap) covers the round trip comfortably. Book an early morning slot to reach before peak crowds.</dd>
@@ -99,7 +99,8 @@ faqs:
     a: |
         Ujjain is only 55 km (1 hour) from Indore — any car works. For the popular round trip including Omkareshwar and Maheshwar (about 240 km total), a compact sedan (Dzire, Amaze) or hatchback is sufficient.
   - q: "What documents do I need for Indore self-drive rental?"
-    a: "Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Verification is completed online after booking, before pickup."
+    a: |
+        Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Verification is completed online after booking, before pickup.
   - q: "Can I rent a self-drive car in Indore for a day trip to Maheshwar?"
     a: "Yes. Maheshwar is about 95 km (2 hours) from Indore. A day rental (8-hour, 150-200 km cap) covers the round trip comfortably. Book an early morning slot to reach before peak crowds."
   - q: "Are FASTag tolls applicable on Indore outstation trips?"

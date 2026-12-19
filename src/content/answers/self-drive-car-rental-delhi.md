@@ -34,7 +34,7 @@ bodyHtml: |
     <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Related questions</h2>
     <dl>
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What is the minimum age for self-drive car rental in Delhi?</dt>
-    <dd>Minimum age depends on the partner — usually 21, some accept 18; premium cars may need a higher age. Each car shows its requirement before you book.</dd>
+    <dd>Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Each car shows its requirement before you book.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I take a self-drive car from Delhi to Manali?</dt>
     <dd>Yes, with the right car. Delhi to Manali is about 530 km via NH44 and NH3. An SUV is mandatory for monsoon and October-February travel. Confirm at booking that the partner's outstation permit covers Himachal Pradesh. Book at zymo.app and declare Manali as the destination during partner handover.</dd>
@@ -93,7 +93,8 @@ bodyHtml: |
     </article>
 faqs: 
   - q: "What is the minimum age for self-drive car rental in Delhi?"
-    a: "Minimum age depends on the partner — usually 21, some accept 18; premium cars may need a higher age. Each car shows its requirement before you book."
+    a: |
+        Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Each car shows its requirement before you book.
   - q: "Can I take a self-drive car from Delhi to Manali?"
     a: |
         Yes, with the right car. Delhi to Manali is about 530 km via NH44 and NH3. An SUV is mandatory for monsoon and October-February travel. Confirm at booking that the partner's outstation permit covers Himachal Pradesh. Book at zymo.app and declare Manali as the destination during partner handover.

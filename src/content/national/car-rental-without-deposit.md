@@ -41,7 +41,7 @@ body: |
     <tbody>
     <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Security deposit</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">₹3,000-15,000, paid online with the booking</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">₹0</td></tr>
     <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Base rental rate</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Standard</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Sometimes higher</td></tr>
-    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Eligibility</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Depends on the partner (usually 21+, some accept 18+)</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Varies by partner</td></tr>
+    <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Eligibility</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">18+ with a permanent driving licence; some partners and premium cars require 21+</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Varies by partner</td></tr>
     <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Car class available</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">All</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Limited (mostly hatchbacks/sedans)</td></tr>
     <tr><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Deposit refund</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Refunded by Zymo within 5–7 working days after the trip</td><td style="padding:10px 8px;border-bottom:1px solid #1C2B36">Nothing to refund</td></tr>
     </tbody></table></div>

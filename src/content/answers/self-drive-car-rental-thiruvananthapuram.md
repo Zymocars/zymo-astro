@@ -46,7 +46,7 @@ bodyHtml: |
     <dd>Munnar is about 270 km from Trivandrum (7-8 hours via Kottayam and Adimali). The route involves the Neriamangalam ghat — SUV or manual hatchback with good hill start needed. Stunning route, best in dry season.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents are needed for self-drive in Thiruvananthapuram?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Carry the original driving licence at pickup, as partners ask for it. Minimum age depends on the partner — usually 21, some accept 18.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Carry the original driving licence at pickup, as partners ask for it. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I book a self-drive car in Trivandrum for a Kerala road trip?</dt>
     <dd>Yes. Trivandrum makes an excellent starting point for a South Kerala circuit: Kovalam → Varkala → Alleppey → Kochi (about 250 km one way). Book a 3-day package with outstation permission.</dd>
@@ -99,7 +99,8 @@ faqs:
     a: |
         Munnar is about 270 km from Trivandrum (7-8 hours via Kottayam and Adimali). The route involves the Neriamangalam ghat — SUV or manual hatchback with good hill start needed. Stunning route, best in dry season.
   - q: "What documents are needed for self-drive in Thiruvananthapuram?"
-    a: "Valid Indian driving licence + Aadhaar or passport. Carry the original driving licence at pickup, as partners ask for it. Minimum age depends on the partner — usually 21, some accept 18."
+    a: |
+        Valid Indian driving licence + Aadhaar or passport. Carry the original driving licence at pickup, as partners ask for it. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher.
   - q: "Can I book a self-drive car in Trivandrum for a Kerala road trip?"
     a: "Yes. Trivandrum makes an excellent starting point for a South Kerala circuit: Kovalam → Varkala → Alleppey → Kochi (about 250 km one way). Book a 3-day package with outstation permission."
   - q: "Are FASTag tolls applicable in Kerala?"

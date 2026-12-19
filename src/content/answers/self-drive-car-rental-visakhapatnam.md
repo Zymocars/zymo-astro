@@ -46,7 +46,7 @@ bodyHtml: |
     <dd>The Borra Caves route (90 km, 2.5 hours) shares the Araku ghat road. Safe in dry season with an SUV. Avoid monsoon ghat driving (July-August) due to landslide risk and slippery switchbacks.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents are needed for self-drive rental in Visakhapatnam?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I drive a Vizag self-drive car to Odisha?</dt>
     <dd>Some Zymo Vizag partners allow Odisha outstation (Puri is 425 km, 7 hours). Confirm explicitly at booking — cross-state permissions vary by partner and car category.</dd>
@@ -98,7 +98,8 @@ faqs:
   - q: "Is the Visakhapatnam to Borra Caves self-drive route safe?"
     a: "The Borra Caves route (90 km, 2.5 hours) shares the Araku ghat road. Safe in dry season with an SUV. Avoid monsoon ghat driving (July-August) due to landslide risk and slippery switchbacks."
   - q: "What documents are needed for self-drive rental in Visakhapatnam?"
-    a: "Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18."
+    a: |
+        Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher.
   - q: "Can I drive a Vizag self-drive car to Odisha?"
     a: "Some Zymo Vizag partners allow Odisha outstation (Puri is 425 km, 7 hours). Confirm explicitly at booking — cross-state permissions vary by partner and car category."
   - q: "What is the best car for a Visakhapatnam to Araku Valley trip?"

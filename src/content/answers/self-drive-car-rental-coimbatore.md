@@ -49,7 +49,7 @@ bodyHtml: |
     <dd>Some partners list EVs such as the Tiago EV and Nexon EV; availability depends on your dates. EVs are cost-effective for short local trips — you pay for charging, not petrol.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents do I need for self-drive rental in Coimbatore?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Tamil Nadu does not require additional state permit for outstation within TN, but Kerala travel needs confirmation from the specific partner.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Tamil Nadu does not require additional state permit for outstation within TN, but Kerala travel needs confirmation from the specific partner.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What is the best car for Coimbatore to Kodaikanal?</dt>
     <dd>Kodaikanal is 170 km (about 5 hours) — the ghat section after Palani is steep. Compact SUV (Creta, Seltos) or manual hatchback with good hill start (i20, Swift) recommended. Automatic transmissions manage well in modern SUVs.</dd>
@@ -103,7 +103,7 @@ faqs:
     a: "Some partners list EVs such as the Tiago EV and Nexon EV; availability depends on your dates. EVs are cost-effective for short local trips — you pay for charging, not petrol."
   - q: "What documents do I need for self-drive rental in Coimbatore?"
     a: |
-        Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Tamil Nadu does not require additional state permit for outstation within TN, but Kerala travel needs confirmation from the specific partner.
+        Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Tamil Nadu does not require additional state permit for outstation within TN, but Kerala travel needs confirmation from the specific partner.
   - q: "What is the best car for Coimbatore to Kodaikanal?"
     a: |
         Kodaikanal is 170 km (about 5 hours) — the ghat section after Palani is steep. Compact SUV (Creta, Seltos) or manual hatchback with good hill start (i20, Swift) recommended. Automatic transmissions manage well in modern SUVs.
