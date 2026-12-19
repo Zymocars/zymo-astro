@@ -64,7 +64,7 @@ bodyHtml: |
     <li><strong>Driving license</strong> — original, valid, at least 1 year old. International Driving Permit (IDP) accepted for foreign nationals.</li>
     <li><strong>Government ID</strong> — Aadhaar card, passport, or voter ID. Must match the name on the driving license.</li>
     <li><strong>Security deposit</strong> — typically ₹3,000–₹15,000 depending on car class; the partner sets the amount, shown on the booking page. Some partners set a low or zero deposit. It is paid online with the booking and held by Zymo; Zymo refunds it within 5–7 working days after the trip.</li>
-    <li><strong>Age requirement</strong> — depends on the provider: usually 21, some accept 18. Premium cars may need a higher age.</li>
+    <li><strong>Age requirement</strong> — 18 or older with a valid permanent driving licence (learner's licence not accepted). Some partners and premium cars may need a higher age (usually 21+).</li>
     </ul>
     </section>
     

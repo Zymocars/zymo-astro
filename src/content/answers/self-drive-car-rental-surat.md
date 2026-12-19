@@ -40,7 +40,7 @@ bodyHtml: |
     <dd>Yes, where a partner offers it. Some partners in Surat offer doorstep delivery to Adajan, Vesu, Athwa, Citylight, and Dumas Road areas. Delivery charges vary by partner and distance — confirm at booking.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents do I need to rent a self-drive car in Surat?</dt>
-    <dd>A valid Indian driving licence and a government-issued ID (Aadhaar or passport). Minimum age depends on the partner — usually 21, some accept 18. International licences are accepted by some Zymo partners.</dd>
+    <dd>A valid Indian driving licence and a government-issued ID (Aadhaar or passport). Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. International licences are accepted by some Zymo partners.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I drive a Surat self-drive car to Gujarat hill stations like Saputara?</dt>
     <dd>Yes, where the partner allows it — trips to Saputara, Dang, Bardoli, and other Gujarat destinations are common. Confirm the outstation permit and per-km charges at the time of booking.</dd>
@@ -100,7 +100,7 @@ faqs:
         Yes, where a partner offers it. Some partners in Surat offer doorstep delivery to Adajan, Vesu, Athwa, Citylight, and Dumas Road areas. Delivery charges vary by partner and distance — confirm at booking.
   - q: "What documents do I need to rent a self-drive car in Surat?"
     a: |
-        A valid Indian driving licence and a government-issued ID (Aadhaar or passport). Minimum age depends on the partner — usually 21, some accept 18. International licences are accepted by some Zymo partners.
+        A valid Indian driving licence and a government-issued ID (Aadhaar or passport). Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. International licences are accepted by some Zymo partners.
   - q: "Can I drive a Surat self-drive car to Gujarat hill stations like Saputara?"
     a: "Yes, where the partner allows it — trips to Saputara, Dang, Bardoli, and other Gujarat destinations are common. Confirm the outstation permit and per-km charges at the time of booking."
   - q: "Is parking available when I return the car in Surat?"

@@ -10,7 +10,7 @@ bodyHtml: |
     <p style="color:#8A94A6;font-size:0.85rem;margin-bottom:1.5rem">Updated June 2026 &middot; General guide — each listing shows its own requirement</p>
     
     <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">What is the minimum age for ZoomCar?</h2>
-    <p data-speakable="true" style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">The minimum age is listed on each car's booking page before payment, and premium and large SUVs — including the Fortuner, Thar, and XUV700 — may need a higher age. On Zymo, the minimum age depends on the partner: usually 21, and some accept 18.</p>
+    <p data-speakable="true" style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">The minimum age is listed on each car's booking page before payment, and premium and large SUVs — including the Fortuner, Thar, and XUV700 — may need a higher age. On Zymo, drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher.</p>
     
     <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Driving licence age requirement</h2>
     <p style="font-size:1.05rem;color:#FFFFFF;line-height:1.8;margin-bottom:1rem">Holding a valid licence is not always sufficient on its own: the licence usually needs to be at least <strong>1 year old</strong> (check the listing), and some premium cars may ask for more. The listing shows the exact requirement.</p>

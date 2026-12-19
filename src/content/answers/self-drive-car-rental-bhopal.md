@@ -46,7 +46,7 @@ bodyHtml: |
     <dd>Top routes: Bhopal-Sanchi (46 km, 1 hr — Buddhist stupa), Bhopal-Bhimbetka (45 km, 1 hr — rock shelters), Bhopal-Pachmarhi (195 km, about 4 hr). All are good day or overnight trips.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents are needed for self-drive rental in Bhopal?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Complete verification online after booking, before pickup, for a faster handover.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Complete verification online after booking, before pickup, for a faster handover.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Is an SUV needed for Bhopal to Pench Tiger Reserve?</dt>
     <dd>Pench is roughly 340 km from Bhopal — a long day's drive. The highway is mostly flat and smooth — a compact sedan or hatchback manages fine. SUV only if you plan ghat-area drives off the main highway.</dd>
@@ -98,7 +98,8 @@ faqs:
   - q: "What road trips are popular from Bhopal by self-drive?"
     a: "Top routes: Bhopal-Sanchi (46 km, 1 hr — Buddhist stupa), Bhopal-Bhimbetka (45 km, 1 hr — rock shelters), Bhopal-Pachmarhi (195 km, about 4 hr). All are good day or overnight trips."
   - q: "What documents are needed for self-drive rental in Bhopal?"
-    a: "Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. Complete verification online after booking, before pickup, for a faster handover."
+    a: |
+        Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Complete verification online after booking, before pickup, for a faster handover.
   - q: "Is an SUV needed for Bhopal to Pench Tiger Reserve?"
     a: "Pench is roughly 340 km from Bhopal — a long day's drive. The highway is mostly flat and smooth — a compact sedan or hatchback manages fine. SUV only if you plan ghat-area drives off the main highway."
   - q: "Can I get a daily or weekly package in Bhopal?"

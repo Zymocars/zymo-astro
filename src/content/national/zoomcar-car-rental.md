@@ -62,7 +62,7 @@ body: |
     
     <section>
     <h2 style="color:#FFFFFF;margin:2rem 0 0.5rem;font-size:1.4rem">Documents + Age Requirements</h2>
-    <p>ZoomCar bookings (like any self-drive partner on Zymo) require: a valid Indian driving licence (non-learner, at least one year old), a government photo ID (Aadhaar, passport, or voter ID), and a payment method for the refundable security deposit, which is paid online with the booking. Minimum age depends on the partner — usually 21, some accept 18, and premium cars may need a higher age. Foreign nationals additionally need an International Driving Permit. <a href="/answers/documents-self-drive-car-rental-india" style="color:#4F7BFF;text-decoration:none">Full documents guide</a>.</p>
+    <p>ZoomCar bookings (like any self-drive partner on Zymo) require: a valid Indian driving licence (non-learner, at least one year old), a government photo ID (Aadhaar, passport, or voter ID), and a payment method for the refundable security deposit, which is paid online with the booking. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Foreign nationals additionally need an International Driving Permit. <a href="/answers/documents-self-drive-car-rental-india" style="color:#4F7BFF;text-decoration:none">Full documents guide</a>.</p>
     </section>
     
     <section>

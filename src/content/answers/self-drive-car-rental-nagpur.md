@@ -49,7 +49,7 @@ bodyHtml: |
     <dd>SUV is strongly recommended. The Nagpur-Pachmarhi route climbs the Satpura hills — the ghat section after Pipariya benefits from ground clearance and engine braking. Nexon, Creta, or Brezza are ideal.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents are needed for self-drive car rental in Nagpur?</dt>
-    <dd>Valid Indian driving licence + Aadhaar card (or passport for non-residents). Minimum age depends on the partner — usually 21, some accept 18. Verification is completed online after booking, before pickup.</dd>
+    <dd>Valid Indian driving licence + Aadhaar card (or passport for non-residents). Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Verification is completed online after booking, before pickup.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I take a Nagpur self-drive car to Chhattisgarh?</dt>
     <dd>State border permissions vary by partner. For Chhattisgarh entry, explicitly confirm at booking and request an outstation permission letter if required.</dd>
@@ -102,7 +102,7 @@ faqs:
     a: "SUV is strongly recommended. The Nagpur-Pachmarhi route climbs the Satpura hills — the ghat section after Pipariya benefits from ground clearance and engine braking. Nexon, Creta, or Brezza are ideal."
   - q: "What documents are needed for self-drive car rental in Nagpur?"
     a: |
-        Valid Indian driving licence + Aadhaar card (or passport for non-residents). Minimum age depends on the partner — usually 21, some accept 18. Verification is completed online after booking, before pickup.
+        Valid Indian driving licence + Aadhaar card (or passport for non-residents). Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. Verification is completed online after booking, before pickup.
   - q: "Can I take a Nagpur self-drive car to Chhattisgarh?"
     a: "State border permissions vary by partner. For Chhattisgarh entry, explicitly confirm at booking and request an outstation permission letter if required."
 ---

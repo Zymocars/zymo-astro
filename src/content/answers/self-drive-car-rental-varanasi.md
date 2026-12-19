@@ -41,7 +41,7 @@ bodyHtml: |
     <dd>Sigra, Nadesar, Lanka, Orderly Bazar, and Cantonment are the primary zones. Lal Bahadur Shastri Airport (IATA: VNS) delivery is available from select partners.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">What documents do I need for self-drive rental in Varanasi?</dt>
-    <dd>Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. For international visitors: IDP (International Driving Permit) required alongside home country licence.</dd>
+    <dd>Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. For international visitors: IDP (International Driving Permit) required alongside home country licence.</dd>
     
     <dt style="color:#FFFFFF;font-weight:600;margin-top:1rem">Can I book a self-drive car for the Varanasi Ghat sunrise tour?</dt>
     <dd>Yes, where a partner offers early-morning hourly slots. Cars cannot reach the riverfront, so drive to a lot near Godowlia Chowk or Assi Ghat and walk the ghats — Dashashwamedh, Assi, Manikarnika, and Harishchandra.</dd>
@@ -93,7 +93,7 @@ faqs:
     a: "Sigra, Nadesar, Lanka, Orderly Bazar, and Cantonment are the primary zones. Lal Bahadur Shastri Airport (IATA: VNS) delivery is available from select partners."
   - q: "What documents do I need for self-drive rental in Varanasi?"
     a: |
-        Valid Indian driving licence + Aadhaar or passport. Minimum age depends on the partner — usually 21, some accept 18. For international visitors: IDP (International Driving Permit) required alongside home country licence.
+        Valid Indian driving licence + Aadhaar or passport. Drivers must be 18 or older with a valid permanent driving licence (learner's licence not accepted); some partners and premium cars require 21 or higher. For international visitors: IDP (International Driving Permit) required alongside home country licence.
   - q: "Can I book a self-drive car for the Varanasi Ghat sunrise tour?"
     a: |
         Yes, where a partner offers early-morning hourly slots. Cars cannot reach the riverfront, so drive to a lot near Godowlia Chowk or Assi Ghat and walk the ghats — Dashashwamedh, Assi, Manikarnika, and Harishchandra.
